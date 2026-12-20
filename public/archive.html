@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>soundcheck - archive</title>
+<!-- front-end library #2: Swiper -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+<script src="js/archive.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <a href="index.html" class="logo">soundcheck</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="my_shows.html">My Shows</a>
+      <a href="archive.html" aria-current="page">Archive</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section aria-labelledby="archive-title">
+    <div class="row-head"><h2 class="section-label" id="archive-title">Archive</h2></div>
+    <div class="archive-grid" id="notes-grid">
+      <p class="loading">Loading your memories…</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="add-note-title">
+    <div class="row-head"><h2 class="section-label" id="add-note-title">Add post-show notes</h2></div>
+    <form class="form-panel" id="note-form">
+      <div>
+        <label for="n-show">Show</label>
+        <select id="n-show" required></select>
+      </div>
+      <div>
+        <label for="n-rating">Rating (1–5)</label>
+        <select id="n-rating">
+          <option value="">No rating</option>
+          <option value="5">5 — all timer</option>
+          <option value="4">4 — great</option>
+          <option value="3">3 — good</option>
+          <option value="2">2 — meh</option>
+          <option value="1">1 — rough</option>
+        </select>
+      </div>
+      <div>
+        <label for="n-moment">Favorite moment</label>
+        <textarea id="n-moment" placeholder="The encore under the house lights…"></textarea>
+      </div>
+      <div>
+        <label for="n-songs">Favorite performances (comma separated)</label>
+        <input type="text" id="n-songs" placeholder="Song one, Song two">
+      </div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <button class="btn-primary" type="submit">Save note</button>
+        <button class="btn-link" id="cancel-edit" hidden>Cancel edit</button>
+      </div>
+      <p class="form-msg" id="note-msg"></p>
+    </form>
+  </section>
+
+  <section aria-labelledby="add-photo-title" id="photo-section" hidden>
+    <div class="row-head"><h2 class="section-label" id="add-photo-title">Add photos to a note</h2></div>
+    <form class="form-panel" id="photo-form">
+      <div>
+        <label for="p-note">Note</label>
+        <select id="p-note" required></select>
+      </div>
+      <div>
+        <label for="p-file">Photo</label>
+        <input type="file" id="p-file" accept="image/*" required>
+      </div>
+      <button class="btn-primary" type="submit">Upload photo</button>
+      <p class="form-msg" id="photo-msg"></p>
+    </form>
+  </section>
+
+</main>
+
+<footer><div>soundcheck - INST 377 Final Project</div></footer>
+
+</body>
+</html>

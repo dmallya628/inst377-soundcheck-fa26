@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>soundcheck - show</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script src="js/show.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <a href="index.html" class="logo">soundcheck</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="my_shows.html" aria-current="page">My Shows</a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="stub-big" aria-label="Show details">
+    <div class="stub-main">
+      <p class="eyebrow" id="stub-eyebrow">Admit one</p>
+      <h1 id="artist-name">Loading. . . </h1>
+      <div class="status" role="group" aria-label="Your status" id="status-buttons" hidden>
+        <button type="button" data-status="interested" aria-pressed="false">Interested</button>
+        <button type="button" data-status="going" aria-pressed="false">Going</button>
+        <button type="button" data-status="went" aria-pressed="false">Went</button>
+      </div>
+      <p class="hint" id="status-hint"></p>
+    </div>
+    <div class="stub-side">
+      <div class="field"><span class="field-label">Date</span><span id="show-date">—</span></div>
+      <div class="field"><span class="field-label">Venue</span><span id="show-venue">—</span></div>
+      <div class="field"><span class="field-label">Source</span><span id="show-source">—</span></div>
+    </div>
+  </section>
+
+  <p class="loading" id="primer-loading">Building your artist primer. . . (this may take a few seconds the first time)</p>
+
+  <div id="primer" hidden>
+
+    <section class="section" aria-labelledby="who">
+      <div class="section-head"><h2 id="who">Artist bio</h2></div>
+      <div class="section-body">
+        <p class="bio" id="bio"></p>
+        <div class="tags" id="genres"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="albums">
+      <div class="section-head"><h2 id="albums">Essential albums</h2></div>
+      <div class="section-body albums" id="albums-list"></div>
+    </section>
+
+    <section class="section" aria-labelledby="tour">
+      <div class="section-head">
+        <h2 id="tour">On this tour</h2>
+        <p id="tour-sub">From their recent setlists on setlist.fm.</p>
+      </div>
+      <div class="section-body">
+        <div class="spoiler" id="spoiler">
+          <p class="big">Setlist hidden to avoid spoilers.</p>
+          <button type="button" class="btn-primary" id="show-setlist" aria-controls="setlist-chart" aria-expanded="false">Show me what they're playing</button>
+        </div>
+        <div class="setlist-chart" id="setlist-chart" hidden>
+          <div class="chart-wrap"><canvas id="setlist-canvas"></canvas></div>
+          <button type="button" class="btn-link" id="hide-setlist" aria-controls="setlist-chart">Hide setlist</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="start">
+      <div class="section-head">
+        <h2 id="start">Top songs</h2>
+        <p>Current top tracks, from Deezer.</p>
+      </div>
+      <ol class="section-body starts" id="top-tracks"></ol>
+    </section>
+
+    <section class="section" aria-labelledby="similar">
+      <div class="section-head">
+        <h2 id="similar">If you like them</h2>
+        <p>Similar artists, from Deezer.</p>
+      </div>
+      <div class="section-body similar" id="similar-artists"></div>
+    </section>
+
+    <section class="section" aria-labelledby="past">
+      <div class="section-head">
+        <h2 id="past">Recent shows</h2>
+        <p>Recent tour dates from setlist.fm.</p>
+      </div>
+      <div class="section-body results" id="past-shows"></div>
+    </section>
+
+  </div>
+
+</main>
+
+<footer><div>soundcheck - INST 377 Final Project</div></footer>
+
+</body>
+</html>

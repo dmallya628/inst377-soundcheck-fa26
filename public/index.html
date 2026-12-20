@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>soundcheck - home</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/home.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <a href="index.html" class="logo">soundcheck</a>
+    <div class="nav-links">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="my_shows.html">My Shows</a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="main" aria-labelledby="main-title">
+    <h1 id="main-title">Your soundcheck before soundcheck!</h1>
+    <p class="sub-title">Find an artist you're seeing live and get a listening guide. Afterward, upload your post-show notes and photos.</p>
+    <form class="search" role="search" id="main-search">
+      <label for="q">Search for an artist</label>
+      <input id="q" type="search" placeholder="Search an artist (e.g. BTS)" required>
+      <button type="submit">Find artist</button>
+    </form>
+    <p class="hint">Artist data obtained from MusicBrainz</p>
+    <p class="hint">Setlists obtained from setlist.fm</p>
+  </section>
+
+  <section aria-labelledby="upcoming">
+    <div class="row-head">
+      <h2 class="section-label" id="upcoming">Upcoming shows</h2>
+      <a href="my_shows.html">See all</a>
+    </div>
+    <div class="stubs" id="upcoming-stubs">
+      <p class="loading">Loading your shows. . .</p>
+    </div>
+  </section>
+
+  <section id="archive-preview" aria-labelledby="archive-title">
+    <div class="row-head">
+      <h2 class="section-label" id="archive-title">Archived shows</h2>
+      <a href="archive.html">Open archive</a>
+    </div>
+    <div class="archive-grid" id="archive-grid">
+      <p class="loading">Loading your post-show memories. . .</p>
+    </div>
+  </section>
+
+</main>
+
+<footer><div>soundcheck - INST 377 Final Project</div></footer>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>soundcheck - my shows</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/my_shows.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <a href="index.html" class="logo">soundcheck</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="my_shows.html" aria-current="page">My Shows</a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section aria-labelledby="find-title">
+    <div class="row-head"><h2 class="section-label" id="find-title">Find an artist</h2></div>
+    <form class="search" role="search" id="artist-search">
+      <label for="q">Search for an artist</label>
+      <input id="q" type="search" placeholder="Search an artist (e.g. BTS)" required>
+      <button type="submit">Search</button>
+    </form>
+    <p class="hint">Search powered by MusicBrainz.</p>
+    <div class="results" id="search-results" hidden></div>
+  </section>
+
+  <section aria-labelledby="saved-title">
+    <div class="row-head"><h2 class="section-label" id="saved-title">Your saved shows</h2></div>
+    <div class="stubs" id="saved-stubs">
+      <p class="loading">Loading your shows. . .</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="manual-title">
+    <div class="row-head"><h2 class="section-label" id="manual-title">Add a show manually</h2></div>
+    <form class="form-panel" id="manual-form">
+      <div>
+        <label for="m-artist">Artist</label>
+        <input type="text" id="m-artist" required>
+      </div>
+      <div>
+        <label for="m-date">Date</label>
+        <input type="date" id="m-date">
+      </div>
+      <div>
+        <label for="m-venue">Venue</label>
+        <input type="text" id="m-venue">
+      </div>
+      <div>
+        <label for="m-city">City</label>
+        <input type="text" id="m-city">
+      </div>
+      <div>
+        <label for="m-status">Status</label>
+        <select id="m-status">
+          <option value="interested">Interested</option>
+          <option value="going" selected>Going</option>
+          <option value="went">Went</option>
+        </select>
+      </div>
+      <button class="btn-primary" type="submit">Save show</button>
+      <p class="form-msg" id="manual-msg"></p>
+    </form>
+  </section>
+
+</main>
+
+<footer><div>soundcheck - INST 377 Final Project</div></footer>
+
+</body>
+</html>
